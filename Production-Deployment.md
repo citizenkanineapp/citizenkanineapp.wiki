@@ -62,13 +62,10 @@ npm script heroku-postbuild in [package.json](https://github.com/citizenkanineap
 
 *WARNING* confusing naming conventions at work here.
 
-"CK Intuit App" refers to a "daemon app" hosted by Intuit and accessed via the developer portal.
-
-"CK Production App" refers to the actual cloud-hosted production React application
-
-"CK QB Account" refers to the Quickbooks account owned by Citizen Kanine. It is the ultimate source of truth for client data and invoices.
-
-"Sandbox QB Account" refers to the Quickbooks sandbox account owned by the citizenkanineapp@gmail.com Intuit developer account. It is a mock of the CK QB Account, containing dummy data. 
+* "CK Intuit App" refers to a "daemon app" hosted by Intuit and accessed via the developer portal.
+* "CK Production App" refers to the actual cloud-hosted production React application
+* "CK QB Account" refers to the Quickbooks account owned by Citizen Kanine. It is the ultimate source of truth for client data and invoices.
+* "Sandbox QB Account" refers to the Quickbooks sandbox account owned by the citizenkanineapp@gmail.com Intuit developer account. It is a mock of the CK QB Account, containing dummy data. 
 
 Login to [intuit developer portal](https://developer.intuit.com/)
 
