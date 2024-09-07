@@ -1,4 +1,4 @@
-### * [Project Overview](https://github.com/citizenkanineapp/citizenkanineapp/wiki/Project-Overview)
-* Development installation and setup
-* Production Deployment
-* Code overview
+### [Project Overview](https://github.com/citizenkanineapp/citizenkanineapp/wiki/Project-Overview)
+### Development installation and setup
+### Production Deployment
+### Code overview
