@@ -1,5 +1,9 @@
 See project [README](https://github.com/citizenkanineapp/citizenkanineapp?tab=readme-ov-file#citizen-kanine)
 
-# Intuit Developer Sandbox
+# Sandbox Quickbooks Account
 
-Setup mock QB account for development and testing
+Sandbox QB Acct mocks the CK QB Acct for development and testing purposes.
+
+Access via [Intuit Developer Portal](https://developer.intuit.com/sandbox-companies)
+
+Client data entry *must* conform to the following guidelines.
