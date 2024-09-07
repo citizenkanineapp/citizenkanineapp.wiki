@@ -1,6 +1,6 @@
 The Citizen Kanine application is dependent on the following resources:
 
-1. Gmail Account
+### Gmail Account
 
 > Developer gmail address: citizenkanineapp@gmail.com
 
@@ -10,11 +10,11 @@ The Citizen Kanine application is dependent on the following resources:
 
 > Passwords available in 'CK - App Documentation' document on acct Google Drive 
 
-2. Github
+### Github
 
 > This repo contains production code and developer wiki
 
-3. [Heroku](https://heroku.com)
+### [Heroku](https://heroku.com)
 
 > Cloud host for production app
 
@@ -22,16 +22,16 @@ The Citizen Kanine application is dependent on the following resources:
 
 > Store for resource keys for both PROD and DEV environments
 
-4. [Intuit Developer Portal](https://developer.intuit.com/)
+### [Intuit Developer Portal](https://developer.intuit.com/)
 
 > Allows Citizen Kanine App to connect to QB API
 
 > Developer Sandbox Company facilitates app development and testing
 
-5. MapTiler
+### MapTiler
 
 > Sets address pins in interactive map view
 
-6. [Cloudinary](http://cloudinary.com)
+### [Cloudinary](http://cloudinary.com)
 
 > Image uploading
