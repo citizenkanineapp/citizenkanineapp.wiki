@@ -1,5 +1,5 @@
 # Heroku
-[heroku](https://heroku.com)
+login to [heroku](https://heroku.com)
 
 ## PROD vs STAGING environments
 
