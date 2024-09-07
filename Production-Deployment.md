@@ -56,6 +56,7 @@ npm script heroku-postbuild in [package.json](https://github.com/citizenkanineap
 "heroku-post"build": "npm run-script build-stage"
 # for PROD
 "heroku-post"build": "npm run-script build-prod"
+```
 
 # Quickbooks App
 
