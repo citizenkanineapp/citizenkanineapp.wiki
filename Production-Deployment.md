@@ -62,15 +62,15 @@ npm script heroku-postbuild in [package.json](https://github.com/citizenkanineap
 
 *WARNING* confusing naming conventions at work here.
 
-* "CK Intuit App" refers to a "daemon app" hosted by Intuit and accessed via the developer portal.
+* "CK Intuit App" refers to a "daemon app" hosted by Intuit and accessed via the Intuit developer portal.
 * "CK Production App" refers to the actual cloud-hosted production React application
 * "CK QB Account" refers to the Quickbooks account owned by Citizen Kanine. It is the ultimate source of truth for client data and invoices.
 * "Sandbox QB Account" refers to the Quickbooks sandbox account owned by the citizenkanineapp@gmail.com Intuit developer account. It is a mock of the CK QB Account, containing dummy data. 
 
 Login to [intuit developer portal](https://developer.intuit.com/)
 
-The CK Intuit App (accessed via app dashboard) allows the CK Production App to connect to Intuit Quickbooks API and grants read and write data to the CK QB account. For prod app, PROD keys are already stored by Heroku. For staging app, DEV keys are already stored by heroku.
+The CK Intuit App (accessed via app dashboard) grants read and write access to CK Production App for connected Quickbook accounts.
 
-The CK Intuit App has a set of both PROD and DEV credentials. PROD credentials give app read and write access to CK QB account. DEV credentials give app read and write access to Sandbox QB Account. For local development, DEV keys need to be added to .env
+The CK Intuit App has a set of both PROD and DEV credentials. PROD credentials give app read and write access to CK QB account. DEV credentials give app read and write access to Sandbox QB Account. For local development, DEV keys need to be added to .env. For PROD and STAGE cloud environments, keys are already stored on Heroku and connected to their respective apps. PROD app uses PROD credentials; STAGE app uses DEV credentials.
 
 No further configuration needed.
