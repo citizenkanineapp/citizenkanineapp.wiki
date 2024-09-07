@@ -11,7 +11,7 @@ The Citizen Kanine application is dependent on the following resources:
 
 * This repo contains production code and developer wiki
 
-### [Heroku](https://heroku.com)
+### [Heroku](https://github.com/citizenkanineapp/citizenkanineapp/wiki/Production-Deployment#heroku)
 
 * Cloud host for production app
 * Cloud host for production database
