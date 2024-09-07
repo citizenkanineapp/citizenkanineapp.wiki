@@ -1,4 +1,4 @@
-## Heroku Environment
+# Heroku
 
 ## PROD vs STAGING environments
 
