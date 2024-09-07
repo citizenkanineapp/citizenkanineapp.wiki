@@ -1,10 +1,16 @@
-### Heroku Environment
+## Heroku Environment
 
-### PROD vs STAGING environments
+## PROD vs STAGING environments
 
-### Heroku PostgreSQL
+## Heroku PostgreSQL
+### Database Schema
+PostgreSQL database organized into schemas.
 
-### Deploy to Heroku with git CLI
+Production app reads and writes to PROD. Client data sourced from Citizen Kanine QB account.
+
+Staging app reads and writes to STAGE. Client data sourced from developer sandbox QB acccount.
+
+## Deploy to Heroku with git CLI
 confirm git remote:
 ```
 ± git remote -v
