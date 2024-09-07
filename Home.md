@@ -1,4 +1,4 @@
-# Citizen Kanine App Wiki
+### Citizen Kanine App Wiki
 
 * [Project Overview](https://github.com/citizenkanineapp/citizenkanineapp/wiki/Project-Overview)
 * Development installation and setup
