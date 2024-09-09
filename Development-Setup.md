@@ -57,3 +57,19 @@ Services names must NOT be changed without altering code in the app to exact mat
 All services are a sub-product of the 'Group Dog Walking' service
 
 ![](https://github.com/citizenkanineapp/citizenkanineapp/blob/main/documentation/images/qb_products_details2.png)
+
+## Invoices
+
+Invoice can be viewed via the sidebar menu
+
+> Sales \> Invoices
+
+When CK submits and sends invoice from the CK QB account, QB should send an automated email that includes a button-link that allows clients to "Review and Pay".
+
+This does not occur via the Sandbox QB account.
+
+## Settings
+
+Both ACH and Credit Cards must be labelled as acceptable payments.
+
+![](https://github.com/citizenkanineapp/citizenkanineapp/blob/main/documentation/images/qb_payments_settings.png)
