@@ -69,10 +69,20 @@ npm script heroku-postbuild in [package.json](https://github.com/citizenkanineap
 
 Login to [intuit developer portal](https://developer.intuit.com/)
 
-NEED SCREENSHOTS
-
 The CK Intuit App (accessed via app dashboard) grants read and write access to CK Production App for connected Quickbook accounts.
 
+It can be accessed first via the Citizen Kanine Workspace via the top right menu bar
+
+> My Hub \> Workspaces
+
+![](https://github.com/citizenkanineapp/citizenkanineapp/blob/main/documentation/images/intuit_apps.png)
+
+and once inside, via the CK App.
+
 The CK Intuit App has a set of both PROD and DEV credentials. PROD credentials give app read and write access to CK QB account. DEV credentials give app read and write access to Sandbox QB Account. For local development, DEV keys need to be added to .env. For PROD and STAGE cloud environments, keys are already stored on Heroku and connected to their respective apps. PROD app uses PROD credentials; STAGE app uses DEV credentials.
+
+To view credentials, navigate to CK App, and then to Keys and Credentials via the sidebar
+
+![](https://github.com/citizenkanineapp/citizenkanineapp/blob/main/documentation/images/Screen%20Shot%202024-09-09%20at%204.26.08%20PM.png)
 
 No further configuration needed.
