@@ -57,6 +57,11 @@ npm script heroku-postbuild in [package.json](https://github.com/citizenkanineap
 # for PROD
 "heroku-post"build": "npm run-script build-prod"
 ```
+These script set the value of REACT_APP_REDIRECT environment variable via [https://github.com/citizenkanineapp/citizenkanineapp/blob/main/.env-cmdrc](.env-cmdrc)
+
+These front-end redirects facilitate OAUTH2 flow when connecting to QB API. 
+
+Heroku build process can intelligently determine env variable as ENV=PROD or ENV=STAGING in the Node Server. However, it cannot do the same for the client-side React build.  This is a hack-y solution.
 
 # Citizen Kanine Intuit App
 
