@@ -1,3 +1,5 @@
+# Local Development Setup
+
 See project [README](https://github.com/citizenkanineapp/citizenkanineapp?tab=readme-ov-file#citizen-kanine)
 
 # Sandbox Quickbooks Account
