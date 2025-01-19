@@ -22,7 +22,7 @@ The Citizen Kanine application is dependent on the following resources:
 * Allows Citizen Kanine App to connect to QB API
 * Developer Sandbox Company facilitates app development and testing
 
-### MapTiler
+### [MapTiler](https://cloud.maptiler.com/maps/)
 
 * Sets address pins in interactive map view
 
