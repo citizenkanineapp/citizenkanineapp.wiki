@@ -21,6 +21,7 @@ The Citizen Kanine application is dependent on the following resources:
 
 * Allows Citizen Kanine App to connect to QB API
 * Developer Sandbox Company facilitates app development and testing
+* [Intuit Developer Support](https://help.developer.intuit.com/s/)
 
 ### [MapTiler](https://cloud.maptiler.com/maps/)
 
