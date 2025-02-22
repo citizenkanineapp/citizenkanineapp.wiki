@@ -23,19 +23,18 @@ What all happens:
 
 1) User selects either the 'connect to quickbooks', 'quickbooks sync' or 'create QBO invoices' buttons
 2) Client app redirects to the [/connect_handler](https://github.com/citizenkanineapp/citizenkanineapp/blob/5f905ad7eeb3ba8fbf75f71cdf256c65cff26778/server/routes/quickbooks.oauth2.router.js#L13) endpoint.
-
-
-The `/connect_handler` endpoint uses `tools` to construct and external, intuit oauth2 authorization URI, and then Redirects the request to that uri.
+3) The `/connect_handler` endpoint uses `tools` to construct and external, intuit oauth2 authorization URI, and then Redirects the request to that uri.
 
 ![image](https://github.com/user-attachments/assets/47cce5ef-54e0-4076-be13-5ef283c444fc)
 
-This brings you to the external the QBO login-screen that you will encounter. The redirected request contains a callback URI, which routes the request *back* to this server destination at `\callback`.
+4) This brings you to the external the QBO login-screen that you will encounter. The redirected request contains a callback URI, which routes the request *back* to this server destination at `\callback`.
 
 ![image](https://github.com/user-attachments/assets/b980e837-fa70-4a59-bf5f-981a8d9fa664)
 
-This redirect API must be identified in the QBO daemon app. [see here](https://github.com/citizenkanineapp/citizenkanineapp/wiki/Production-Deployment#to-view-uri-callbacks-navigate-to-ck-app----settings----redirect-uri)
+5) This redirect API must be identified in the QBO daemon app. [see here](https://github.com/citizenkanineapp/citizenkanineapp/wiki/Production-Deployment#to-view-uri-callbacks-navigate-to-ck-app----settings----redirect-uri)
 
 
+SOME MORE DETAILS I DON"T WANNA DEAL WITH RN
 
 acquire access token, and [config.json](https://github.com/citizenkanineapp/citizenkanineapp/blob/main/config.json) to acquire Intuit API endpoint.
 
