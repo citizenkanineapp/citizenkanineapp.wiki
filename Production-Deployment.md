@@ -90,4 +90,8 @@ To view credentials, navigate to CK App, and then to Keys and Credentials via th
 
 ![](https://github.com/citizenkanineapp/citizenkanineapp/blob/main/documentation/images/Screen%20Shot%202024-09-09%20at%204.26.08%20PM.png)
 
+To view URI callbacks, navigate to CK App --> Settings --> Redirect URI
+
+![Screenshot_20250222_103842](https://github.com/user-attachments/assets/7e9bd0ed-4693-458e-980f-1600542fa29b)
+
 No further configuration needed.
