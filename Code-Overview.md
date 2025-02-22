@@ -33,7 +33,7 @@ This brings you to the external the QBO login-screen that you will encounter. Th
 
 ![image](https://github.com/user-attachments/assets/b980e837-fa70-4a59-bf5f-981a8d9fa664)
 
-This redirect API must be identified in the QBO daemon app.
+This redirect API must be identified in the QBO daemon app. [see here](https://github.com/citizenkanineapp/citizenkanineapp/wiki/Production-Deployment#to-view-uri-callbacks-navigate-to-ck-app----settings----redirect-uri)
 
 
 
