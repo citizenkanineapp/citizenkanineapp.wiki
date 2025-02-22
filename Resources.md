@@ -26,6 +26,10 @@ The Citizen Kanine application is dependent on the following resources:
 
 * Sets address pins in interactive map view
 
+### [Radar](https://radar.com/)
+
+* Determines geographic coordinates for client street address
+
 ### [Cloudinary](http://cloudinary.com)
 
 * Image uploading
