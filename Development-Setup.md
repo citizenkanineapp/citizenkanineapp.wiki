@@ -28,7 +28,14 @@ Phone numbers can be added to the PHONE NUMBER (primary) and MOBILE NUMBER (seco
 
 ### Dogs and Scheduled Walks
 
-Dogs and scheduled walk days are recorded in the NOTES AND ATTACHMENTS field.
+Dogs and scheduled walk days are recorded in the NOTES AND ATTACHMENTS field. Days of week MUST be written as:
+> * Mon
+> * Tues
+> * Wed
+> * Thurs
+> * Fri
+
+"Tue" or "Thu" will not be written properly.
 
 For multiple dogs/days:
 
