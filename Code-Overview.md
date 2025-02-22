@@ -17,9 +17,31 @@ What all happens:
 
 [./server/modules/tools.js](https://github.com/citizenkanineapp/citizenkanineapp/blob/main/server/modules/tools.js)
 
-* This is a utility adapted from a provided QBO oauth2.0 SDK for node. Contains methods for refreshing QBO authentication endpoints, checking and refreshing access tokens, token session storage, etc. Called in server endpoints with `quickbooks.<route>.router.js` filenames.
+* `Tools` is a utility module adapted from a provided QBO oauth2.0 SDK for node. Contains methods for refreshing QBO authentication endpoints, checking and refreshing access tokens, token session storage, etc. Called in server endpoints with `quickbooks.<route>.router.js` filenames.
 
 [./server/routes/quickbooks.auth2.router.js](https://github.com/citizenkanineapp/citizenkanineapp/blob/main/server/modules/tools.js)
 
-1) User selects 'connect to quickbooks', 'quickbooks sync' or 'create QBO invoices'. Client app redirects to this [/connect_handler](https://github.com/citizenkanineapp/citizenkanineapp/blob/5f905ad7eeb3ba8fbf75f71cdf256c65cff26778/server/routes/quickbooks.oauth2.router.js#L13) route. SEE [.env-cmdrc](https://github.com/citizenkanineapp/citizenkanineapp/blob/main/.env-cmdrc#L2); [quickbooks.saga.js](https://github.com/citizenkanineapp/citizenkanineapp/blob/main/.env-cmdrc#L2)
+1) User selects either the 'connect to quickbooks', 'quickbooks sync' or 'create QBO invoices' buttons
+2) Client app redirects to the [/connect_handler](https://github.com/citizenkanineapp/citizenkanineapp/blob/5f905ad7eeb3ba8fbf75f71cdf256c65cff26778/server/routes/quickbooks.oauth2.router.js#L13) endpoint.
+
+
+The `/connect_handler` endpoint uses `tools` to construct and external, intuit oauth2 authorization URI, and then Redirects the request to that uri.
+
+![image](https://github.com/user-attachments/assets/47cce5ef-54e0-4076-be13-5ef283c444fc)
+
+This brings you to the external the QBO login-screen that you will encounter. The redirected request contains a callback URI, which routes the request *back* to this server destination at `\callback`.
+
+![image](https://github.com/user-attachments/assets/b980e837-fa70-4a59-bf5f-981a8d9fa664)
+
+This redirect API must be identified in the QBO daemon app.
+
+
+
+acquire access token, and [config.json](https://github.com/citizenkanineapp/citizenkanineapp/blob/main/config.json) to acquire Intuit API endpoint.
+
+![image](https://github.com/user-attachments/assets/f3ad30b5-98b5-431e-9e88-9bbbce86b3dc)
+
+IF Access token is out-of-date, `/connect_handler` 
+
+SEE [.env-cmdrc](https://github.com/citizenkanineapp/citizenkanineapp/blob/main/.env-cmdrc#L2); [quickbooks.saga.js](https://github.com/citizenkanineapp/citizenkanineapp/blob/main/.env-cmdrc#L2)
 
