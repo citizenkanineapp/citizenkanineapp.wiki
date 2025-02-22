@@ -86,11 +86,11 @@ and once inside, via the CK App.
 
 The CK Intuit App has a set of both PROD and DEV credentials. PROD credentials give app read and write access to CK QB account. DEV credentials give app read and write access to Sandbox QB Account. For local development, DEV keys need to be added to .env. For PROD and STAGE cloud environments, keys are already stored on Heroku and connected to their respective apps. PROD app uses PROD credentials; STAGE app uses DEV credentials.
 
-To view credentials, navigate to CK App, and then to Keys and Credentials via the sidebar
+### To view credentials, navigate to CK App, and then to Keys and Credentials via the sidebar
 
 ![](https://github.com/citizenkanineapp/citizenkanineapp/blob/main/documentation/images/Screen%20Shot%202024-09-09%20at%204.26.08%20PM.png)
 
-To view URI callbacks, navigate to CK App --> Settings --> Redirect URI
+### To view URI callbacks, navigate to CK App --> Settings --> Redirect URI
 
 ![Screenshot_20250222_103842](https://github.com/user-attachments/assets/7e9bd0ed-4693-458e-980f-1600542fa29b)
 
