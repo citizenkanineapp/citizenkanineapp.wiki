@@ -32,7 +32,7 @@ Dogs and scheduled walk days are recorded in the NOTES AND ATTACHMENTS field.
 
 For multiple dogs/days:
 
-> Dog1, Dog2, - Mon, Tue, Wed, Thurs, Fri
+> Dog1, Dog2, - Mon, Tues, Wed, Thurs, Fri
 
 or for single dogs/single days:
 
