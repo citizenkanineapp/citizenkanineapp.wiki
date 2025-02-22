@@ -27,12 +27,11 @@ What all happens:
 
 ![image](https://github.com/user-attachments/assets/47cce5ef-54e0-4076-be13-5ef283c444fc)
 
-4) This brings you to the external the QBO login-screen that you will encounter. The redirected request contains a callback URI, which routes the request *back* to this server destination at `\callback`.
+4) This brings you to the external the QBO login-screen that you will encounter. The redirected request contains a callback URI, which routes the request *back* to this server destination at `\callback`. This redirect API must be identified in the QBO daemon app. [see here](https://github.com/citizenkanineapp/citizenkanineapp/wiki/Production-Deployment#to-view-uri-callbacks-navigate-to-ck-app----settings----redirect-uri)
 
 ![image](https://github.com/user-attachments/assets/b980e837-fa70-4a59-bf5f-981a8d9fa664)
 
-5) This redirect API must be identified in the QBO daemon app. [see here](https://github.com/citizenkanineapp/citizenkanineapp/wiki/Production-Deployment#to-view-uri-callbacks-navigate-to-ck-app----settings----redirect-uri)
-
+5) `\callback` automatically re-routes teh user to the 'clients' view on the desktop, even they initiated the QBO connection via the invoice view.
 
 SOME MORE DETAILS I DON"T WANNA DEAL WITH RN
 
