@@ -12,6 +12,15 @@ Production app reads and writes to PROD. Client data sourced from Citizen Kanine
 Staging app reads and writes to STAGE. Client data sourced from developer sandbox QB acccount.
 
 ## Deploy to Heroku with git CLI
+
+to create new git remote location:
+```
+git remote add <remote-name> <url>
+-----
+git remote add heroku https://git.heroku.com/citizen-kanine.git
+git remote add staging https://git.heroku.com/ck-staging.git
+```
+
 confirm git remote:
 ```
 ± git remote -v
